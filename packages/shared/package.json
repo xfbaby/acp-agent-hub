@@ -1,0 +1,19 @@
+{
+  "name": "@acp-mobile/shared",
+  "version": "0.1.0",
+  "description": "Shared ACP core logic extracted from vscode-acp-client for the mobile app",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@agentclientprotocol/sdk": "^0.22.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.5.0"
+  }
+}

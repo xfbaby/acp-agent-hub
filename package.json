@@ -1,0 +1,23 @@
+{
+  "name": "agenthub-monorepo",
+  "private": true,
+  "description": "AgentHub — Multi-platform ACP client monorepo",
+  "license": "MIT",
+  "homepage": "https://github.com/xfbaby/acp-agent-hub",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xfbaby/acp-agent-hub.git"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "clean": "npm run clean --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  }
+}

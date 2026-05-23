@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="200" height="200">
+  <!-- 透明背景 -->
+
+  <!-- 连续线条：A → A → I，黑色 -->
+  <!-- 第一个 A 的左斜线 -->
+  <path d="M 20 75 L 35 30" stroke="black" stroke-width="6" stroke-linecap="round" fill="none"/>
+
+  <!-- 第一个 A 的右斜线（连接到第二个 A） -->
+  <path d="M 35 30 L 50 75 L 65 30" stroke="black" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- 第二个 A 的右斜线（连接到 I） -->
+  <path d="M 65 30 L 80 75" stroke="black" stroke-width="6" stroke-linecap="round" fill="none"/>
+
+  <!-- 中间横杠（两个 A 共用） -->
+  <path d="M 30 55 L 70 55" stroke="black" stroke-width="5" stroke-linecap="round" fill="none"/>
+
+  <!-- I 的竖线 -->
+  <path d="M 80 30 L 80 75" stroke="black" stroke-width="6" stroke-linecap="round" fill="none"/>
+
+  <!-- 底部圆点（I 的装饰） -->
+  <circle cx="80" cy="82" r="3" fill="black"/>
+</svg>

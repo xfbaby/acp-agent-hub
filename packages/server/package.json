@@ -1,0 +1,28 @@
+{
+  "name": "@acp-mobile/server",
+  "version": "0.1.0",
+  "description": "WebSocket relay server for ACP Mobile — bridges mobile clients to AI agent CLI processes",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "watch": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@acp-mobile/shared": "file:../shared",
+    "@agentclientprotocol/sdk": "^0.21.1",
+    "better-sqlite3": "^11.0.0",
+    "pino": "^9.0.0",
+    "pino-pretty": "^11.0.0",
+    "ws": "^8.16.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.0",
+    "@types/node": "^20.0.0",
+    "@types/ws": "^8.5.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.5.0"
+  }
+}

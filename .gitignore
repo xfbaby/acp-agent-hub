@@ -1,0 +1,14 @@
+node_modules/
+dist/
+out/
+*.vsix
+*.map
+.vscode-test/
+.DS_Store
+*.tsbuildinfo
+.env
+.env.local
+*.local.json
+.claude/
+.omc/
+

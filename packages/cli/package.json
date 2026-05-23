@@ -1,0 +1,28 @@
+{
+  "name": "@acp-mobile/cli",
+  "version": "0.1.0",
+  "description": "ACP Client CLI — connect to any ACP-compatible AI coding agent from the terminal",
+  "bin": {
+    "acp": "./bin/acp.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "clean": "rm -rf dist",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@acp-mobile/shared": "file:../shared",
+    "@agentclientprotocol/sdk": "^0.22.1",
+    "commander": "^12.0.0",
+    "ora": "^8.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
